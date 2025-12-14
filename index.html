@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Guru Shwethaa — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="brand">Guru Shwethaa</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- SCROLL CONTAINER - hero full screen -->
+<main>
+
+  <!-- HERO -->
+  <section class="hero-wrap">
+    <div class="hero-inner container">
+      <div class="hero-left">
+        <h1>Hello I'm<br><span style="color:#fff">Guru Shwethaa</span></h1>
+        <p class="lead">IT Engineering Student — enthusiastic, adaptable and ready to contribute a fresh perspective and dedicated work ethic to a motivated team.</p>
+        <p style="margin-top:20px"><a class="btn" href="contact.html">Hire / Contact</a></p>
+      </div>
+
+      <div class="hero-right">
+        <div class="avatar">
+                  </div>
+      </div>
+    </div>
+
+    <div class="down-arrow" title="Scroll to About" onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">⌄</div>
+  </section>
+
+  <!-- ABOUT / WHO AM I -->
+  <section id="about" class="section">
+    <div class="container section card about-grid reveal">
+      <div class="bio">
+        <h2 style="margin-top:0;color:var(--purple)">WHO AM I?</h2>
+        <h3 style="margin:6px 0 14px">I'm Guru Shwethaa — IT Engineering Student</h3>
+        <p>
+          I’m an enthusiastic and confident individual with strong communication skills, seeking opportunities in the IT field to expand my knowledge and skills in a dynamic environment.
+          Eager to explore diverse fields to discover where my strengths best align. Known for adaptability, quick learning, and a positive approach to challenges. Ready to contribute a fresh perspective and a dedicated work ethic to a motivated team.
+        </p>
+
+        <p style="margin-top:18px;color:var(--muted)"><strong>Connect:</strong>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a> • <a href="#" aria-label="GitHub">GitHub</a> • <a href="#" aria-label="Instagram">Instagram</a>
+        </p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--muted);margin-bottom:12px">Top skills</h4>
+        <div style="background:#faf8ff;padding:18px;border-radius:12px">
+          <div class="skill">
+            <div class="label" style="display:flex;justify-content:space-between"><span>HTML & CSS</span><strong>85%</strong></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="85"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="label" style="display:flex;justify-content:space-between"><span>Python</span><strong>80%</strong></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="label" style="display:flex;justify-content:space-between"><span>JavaScript</span><strong>78%</strong></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="78"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="label" style="display:flex;justify-content:space-between"><span>C / C++</span><strong>72%</strong></div>
+            <div class="skill-bar"><div class="skill-fill" data-fill="72"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES preview -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">HERE'S WHAT I'M GOOD AT</h2>
+      <p style="text-align:center;color:var(--muted);margin-top:6px">These are the services I offer</p>
+
+      <div class="services-grid" style="margin-top:28px">
+        <div class="service reveal">
+          <h4>Web & Front-end Development</h4>
+          <p>Responsive websites, UI development & accessible web interfaces using HTML/CSS/JS.</p>
+        </div>
+
+        <div class="service reveal">
+          <h4>Data Analysis & ML</h4>
+          <p>Python-based data analysis, prototyping ML models and AI research projects.</p>
+        </div>
+
+        <div class="service reveal">
+          <h4>Automation & Tools</h4>
+          <p>Automation scripts and prototyping tools to improve workflows (Python/C).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS preview -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">CHECK OUT MY PROJECTS</h2>
+      <p style="text-align:center;color:var(--muted);margin-top:6px">Some work I've built</p>
+
+      <div class="projects-grid" style="margin-top:28px">
+        <div class="project reveal">
+          <h3>Passengers Safety at Bus Stops</h3>
+          <p>System design and prototype focusing on passenger safety and real-time alerts at bus stops.</p>
+        </div>
+
+        <div class="project reveal">
+          <h3>Skill Marketplace for College Students</h3>
+          <p>A marketplace platform connecting students to short-term skill-based gigs and tutoring.</p>
+        </div>
+
+        <div class="project reveal">
+          <h3>Predictive Drowsiness Detection (AI)</h3>
+          <p>An algorithm that calculates real-time drowsiness to improve safety using camera / sensor inputs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK CONTACT CTA -->
+  <section class="section">
+    <div class="container card reveal" style="text-align:center">
+      <h3 style="margin-top:0">Like what you see?</h3>
+      <p style="color:var(--muted)">Reach out for collaboration or internship opportunities — I’m open to learning and contributing.</p>
+      <p style="margin-top:18px"><a class="btn" href="contact.html">Get in touch</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">© <span id="year"></span> Guru Shwethaa — IT Engineering Student • </div>
+</footer>
+
+<script>
+/* reveal on scroll */
+const reveals = document.querySelectorAll('.reveal');
+const skills = document.querySelectorAll('.skill-fill');
+
+function revealOnScroll(){
+  reveals.forEach(el=>{
+    const r = el.getBoundingClientRect();
+    if(r.top < (window.innerHeight - 80)) el.classList.add('visible');
+  });
+  skills.forEach(s=>{
+    const parent = s.closest('.skill-bar');
+    if(!s.style.width){
+      const rect = parent.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 80){
+        s.style.width = s.getAttribute('data-fill') + '%';
+      }
+    }
+  });
+}
+window.addEventListener('scroll', revealOnScroll);
+window.addEventListener('load', ()=>{ document.getElementById('year').textContent = new Date().getFullYear(); revealOnScroll(); });
+</script>
+
+</body>
+</html>
